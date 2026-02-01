@@ -1,0 +1,4 @@
+pandas
+scikit-learn
+openpyxl
+flask  # (Assuming your app.py uses Flask)
